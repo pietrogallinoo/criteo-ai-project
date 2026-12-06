@@ -1,0 +1,7 @@
+/data/raw/
+/results/workflow/
+/results/autonomous/
+.venv/
+__pycache__/
+.Rhistory
+.RData
